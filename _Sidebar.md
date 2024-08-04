@@ -6,7 +6,6 @@ This is the sidebar.
 - [Home](Home)
 - [Introduction](Introduction)
   - [Energy System Models](Energy System Models)
-
 - [Installation Guide](Installation-Guide)
 - [Quick Start](Quick-Start)
 
