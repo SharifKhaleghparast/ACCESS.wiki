@@ -9,5 +9,5 @@ This is a footer.
 **Contact**: For questions or suggestions, reach out to [maintainer@example.com](mailto:maintainer@example.com).
 
 **Additional Resources**: 
-- [Project Repository](ACCESS)
-- [Official Documentation](ACCESS/wiki)
+- [Project Repository](SharifKhaleghparast/ACCESS)
+- [Official Documentation](SharifKhaleghparast/ACCESS/wiki)
