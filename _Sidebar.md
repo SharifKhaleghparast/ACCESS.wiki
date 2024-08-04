@@ -1,17 +1,24 @@
 This is a custom sidebar.
 
-# Sidebar Title
+# Project Documentation
 
-## Section 1
+## Getting Started
 - [Home](Home)
 - [Introduction](Introduction)
-- [Setup](Setup)
+- [Installation Guide](Installation-Guide)
+- [Quick Start](Quick-Start)
 
-## Section 2
-- [Usage](Usage)
-- [API Reference](API-Reference)
+## User Guide
+- [Features](Features)
+- [User Manual](User-Manual)
+- [Best Practices](Best-Practices)
+
+## Developer Guide
+- [Contribution Guidelines](Contribution-Guidelines)
+- [Code Structure](Code-Structure)
+- [API Documentation](API-Documentation)
+
+## Miscellaneous
 - [FAQ](FAQ)
-
-## Section 3
-- [Contributing](Contributing)
-- [Changelog](Changelog)
+- [Glossary](Glossary)
+- [Contact Us](Contact-Us)
