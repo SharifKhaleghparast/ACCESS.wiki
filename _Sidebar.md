@@ -1,4 +1,4 @@
-This is a custom sidebar.
+This is the sidebar.
 
 # Project Documentation
 
