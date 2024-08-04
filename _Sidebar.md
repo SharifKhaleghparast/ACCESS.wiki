@@ -5,7 +5,7 @@ This is the sidebar.
 ## Getting Started
 - [Home](Home)
 - [Introduction](Introduction)
-  - [Energy System Models](Introduction#energy-system-models)
+  - [Energy System Models](Introduction # Energy System Models)
 - [Installation Guide](Installation-Guide)
 - [Quick Start](Quick-Start)
 
