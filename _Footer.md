@@ -1,6 +1,6 @@
 This is a footer.
 
-**Navigation**: [Home](Home) | [Previous](previous-page) | [Next](next-page)
+**Navigation**: [Home](Home) | [Previous](https://github.com/ACCESS/wiki/previous-page) | [Next](next-page)
 
 **Contact**: For questions or suggestions, reach out to [maintainer@example.com](mailto:maintainer@example.com).
 
