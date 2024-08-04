@@ -1,4 +1,3 @@
----
 This is a footer.
 
 **Navigation**: [Home](Home) | [Previous](previous-page) | [Next](next-page)
