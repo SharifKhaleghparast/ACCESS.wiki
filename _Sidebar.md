@@ -6,6 +6,7 @@ This is the sidebar.
 - [Home](Home)
 - [Introduction](Introduction)
   - [Energy System Models](Introduction#Energy_System_Models)
+  - [Agent-based Simulation Models](Introduction#Agent-based_Simulation_Models)
 - [Installation Guide](Installation-Guide)
 - [Quick Start](Quick-Start)
 
